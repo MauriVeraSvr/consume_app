@@ -1,0 +1,26 @@
+/* Ancho de cada radio */
+input[type="radio"], input[type="checkbox"] {
+    margin-right: 0.6rem;
+    margin-left: 0.1rem;
+    accent-color: #798ad6;
+    width: 0.9rem;
+    height: 0.9rem;
+    cursor: pointer;
+}
+
+/* Color del texto */
+label {
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+
+/* Ocultar type=radios deshabilitados */
+input[type="radio"]:disabled {
+    display: none;
+}
+
+label:has(input[type="radio"]:disabled) {
+    color: white;
+    background-color: white;
+}
